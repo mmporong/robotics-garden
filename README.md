@@ -15,7 +15,7 @@
 | `content/assets/`      | 글에 임베드하는 이미지·GIF                        | 동기화가 건드리지 않는 공용 폴더. 글에서 `../assets/파일명`으로 참조                                                                                                                                                 |
 | `content/index.md`     | 홈 랜딩 피드의 마운트 지점 (`#home-feed`)         | 실제 렌더는 `quartz/components/Head.tsx`의 스크립트가 담당                                                                                                                                                           |
 
-일간 리서치는 매일 08:00 KST에 시뮬레이션 분야에서 한 편을 발행해요. Isaac Sim·Isaac Lab·Cosmos·OpenUSD 관련 논문과 NVIDIA 공식 기술 자료도 다뤄요. 매주 월요일 07:00 KST에는 직전 인사이트 이후의 시뮬레이션 자료를 비교한 주간 종합 인사이트를 발행해요. 새 재료가 두 편 미만이면 주간 발행을 보류해요.
+일간 리서치는 매일 08:00 KST에 시뮬레이션 분야에서 한 편을 발행해요. Isaac Sim·Isaac Lab·Cosmos·OpenUSD 관련 논문과 NVIDIA 공식 기술 자료도 다뤄요. 후보는 양팔·VLA·로봇 파운데이션 모델·강화학습 조작 정책을 시뮬레이션에서 학습·평가하거나 실물로 옮긴 논문을 먼저 고르고, 조작 정책 검증·조작용 시뮬레이션, 그 밖의 로봇 시뮬레이션 순으로 내려가요. 매주 월요일 07:00 KST에는 직전 인사이트 이후의 시뮬레이션 자료를 비교한 주간 종합 인사이트를 발행해요. 새 재료가 두 편 미만이면 주간 발행을 보류해요.
 
 Windows 작업 스케줄러에서 `tools/garden_publish.py`를 실행해요. `publication/daily-simulation.md`와 `publication/weekly-insight.md`에 주제와 검증 조건을 두며, 이전 소셜 내비게이션 대기열은 자동 공개하지 않아요. 대기·보류 원고는 `publish: false`와 `draft: true`로 보존해 사이트·검색·자료 색인에서 제외해요. 원고 파일명을 유지해도 자료실에는 실제 발행일을 표시해요.
 
